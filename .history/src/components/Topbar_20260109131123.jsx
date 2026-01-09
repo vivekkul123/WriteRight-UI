@@ -1,0 +1,16 @@
+import { FaYoutube, FaInstagram, FaWhatsapp, FaTwitter, FaLinkedin, FaFacebook } from "react-icons/fa";
+
+export default function Topbar() {
+  return (
+    <div className="bg-gray-800 text-gray-200 text- px-16 py-6 flex justify-between">
+      <span>info@mmtpl.com</span>
+      <div className="flex gap-6">
+        <FaYoutube />
+        <FaInstagram />
+        <FaWhatsapp />
+        <FaTwitter />
+        <FaLinkedin />
+      </div>
+    </div>
+  );
+}
